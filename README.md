@@ -1,5 +1,9 @@
 # System Prompt Storage TypeScript API Library
 
+> [!WARNING]
+> **Deprecated.** This library is no longer maintained, and the hosted API it calls by default (`https://api.cruzluna.dev`) has been shut down, so requests will fail out of the box.
+> It only works against a [self-hosted server](https://github.com/cruzluna/sps), using the `baseURL` client option. The prompts remain available as a read-only archive at [sps.cruzluna.dev](https://sps.cruzluna.dev).
+
 [![NPM version](<https://img.shields.io/npm/v/system-prompt-storage.svg?label=npm%20(stable)>)](https://npmjs.org/package/system-prompt-storage) ![npm bundle size](https://img.shields.io/bundlephobia/minzip/system-prompt-storage)
 
 This library provides convenient access to the System Prompt Storage REST API from server-side TypeScript or JavaScript.
